@@ -1,0 +1,37 @@
+
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Images and datasets
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tiff
+
+data/input/
+data/processed/
+
+# Model files and caches
+models/
+.cache/
+huggingface/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+.env
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

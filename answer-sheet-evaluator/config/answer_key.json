@@ -1,0 +1,12 @@
+{
+  "1": {
+    "question": "What is Machine Learning?",
+    "keywords": ["machine", "learning", "data", "algorithm", "prediction"],
+    "max_marks": 5
+  },
+  "2": {
+    "question": "What is Artificial Intelligence?",
+    "keywords": ["artificial", "intelligence", "computer", "human", "reasoning"],
+    "max_marks": 5
+  }
+}
